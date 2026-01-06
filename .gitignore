@@ -1,0 +1,14 @@
+# Ignore node_modules in both folders
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Ignore environment files (Security best practice)
+.env
+
+# Ignore logs
+npm-debug.log
+
+# Ignore Mac/Windows system files
+.DS_Store
+Thumbs.db
